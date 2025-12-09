@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quelle est votre spécialité?" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupSpecialiteType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radDsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DSI" />
+
+            <RadioButton
+                android:id="@+id/radRsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RSI" />
+
+            <RadioButton
+                android:id="@+id/radSem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SEM" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_marginTop="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quelle est votre club?" />
+
+        <CheckBox
+            android:id="@+id/chkAndroid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Android" />
+
+        <CheckBox
+            android:id="@+id/chkMicrosoft"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Microsoft" />
+
+        <Button
+            android:id="@+id/btnAffich"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Afficher" />
+    </LinearLayout>
+</ScrollView>
